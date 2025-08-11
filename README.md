@@ -1,0 +1,2 @@
+# test-permissions
+testing
